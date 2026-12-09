@@ -2,6 +2,22 @@
   "name": "token-rotation",
   "title": "Refresh token rotation race condition: what logs out every tab",
   "article": "https://fullstack.school/refresh-token-rotation-race-condition/",
-  "measured": { "on": "", "items": [] },
+  "measured": {
+    "on": "9 Dec 2026, AMD EPYC 7B13 (8 cores), Linux 6.12, Node 24.23.0, Postgres 18.7",
+    "items": [
+      {
+        "value": "200 of 200",
+        "label": "two-tab refreshes 0 ms apart signed out by strict rotation, 30 ms one-way latency"
+      },
+      {
+        "value": "184 of 200",
+        "label": "simultaneous pairs where read-then-update forked the family: two live tokens"
+      },
+      {
+        "value": "0",
+        "label": "pairs signed out with a 10 s grace window, at every gap, shared or per-tab"
+      }
+    ]
+  },
   "tryInXano": false
 }

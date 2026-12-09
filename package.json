@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "lint": "biome check",
     "format": "biome check --write",
-    "check": "npm run typecheck && npm run lint && npm test"
+    "check": "npm run typecheck && npm run lint && npm test",
+    "measure": "node src/measure.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
@@ -21,7 +22,7 @@
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "embedded-postgres": "^18.7.0-beta.19",
+    "embedded-postgres": "~18.7.0-beta.19",
     "pg": "^8.23.1"
   }
 }

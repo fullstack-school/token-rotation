@@ -8,6 +8,9 @@ updates:
     ignore:
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # The measured numbers ran on Postgres 18; a new major is a re-measure, not a bump.
+      - dependency-name: 'embedded-postgres'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }

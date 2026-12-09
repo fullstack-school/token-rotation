@@ -1,0 +1,280 @@
+{
+  "pairs": 200,
+  "latencyMs": 30,
+  "graceMs": 10000,
+  "machine": "linux 6.12.68+ x64, 8 cores, Node v24.23.0, Postgres 18.7",
+  "date": "2026-12-09T18:40:02.061Z",
+  "cells": [
+    {
+      "row": "read-then-update",
+      "store": "shared",
+      "gapMs": 0,
+      "signed-in": 0,
+      "signed-out": 16,
+      "forked": 184
+    },
+    {
+      "row": "read-then-update",
+      "store": "shared",
+      "gapMs": 20,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "read-then-update",
+      "store": "shared",
+      "gapMs": 100,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "read-then-update",
+      "store": "shared",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "read-then-update",
+      "store": "per-tab",
+      "gapMs": 0,
+      "signed-in": 0,
+      "signed-out": 19,
+      "forked": 181
+    },
+    {
+      "row": "read-then-update",
+      "store": "per-tab",
+      "gapMs": 20,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "read-then-update",
+      "store": "per-tab",
+      "gapMs": 100,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "read-then-update",
+      "store": "per-tab",
+      "gapMs": 3000,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "shared",
+      "gapMs": 0,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "shared",
+      "gapMs": 20,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "shared",
+      "gapMs": 100,
+      "signed-in": 199,
+      "signed-out": 1,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "shared",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "per-tab",
+      "gapMs": 0,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "per-tab",
+      "gapMs": 20,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "per-tab",
+      "gapMs": 100,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict",
+      "store": "per-tab",
+      "gapMs": 3000,
+      "signed-in": 0,
+      "signed-out": 200,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "shared",
+      "gapMs": 0,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "shared",
+      "gapMs": 20,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "shared",
+      "gapMs": 100,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "shared",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "per-tab",
+      "gapMs": 0,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "per-tab",
+      "gapMs": 20,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "per-tab",
+      "gapMs": 100,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "strict + tab lock",
+      "store": "per-tab",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "shared",
+      "gapMs": 0,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "shared",
+      "gapMs": 20,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "shared",
+      "gapMs": 100,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "shared",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "per-tab",
+      "gapMs": 0,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "per-tab",
+      "gapMs": 20,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "per-tab",
+      "gapMs": 100,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    },
+    {
+      "row": "grace 10 s",
+      "store": "per-tab",
+      "gapMs": 3000,
+      "signed-in": 200,
+      "signed-out": 0,
+      "forked": 0
+    }
+  ],
+  "replays": [
+    {
+      "afterMs": 5000,
+      "status": 200,
+      "thiefGotUsersToken": true,
+      "familyRevoked": false
+    },
+    {
+      "afterMs": 11000,
+      "status": 401,
+      "error": "reuse_detected",
+      "thiefGotUsersToken": false,
+      "familyRevoked": true
+    }
+  ]
+}
