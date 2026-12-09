@@ -1,0 +1,7 @@
+{
+  "name": "token-rotation",
+  "title": "Refresh token rotation race condition: what logs out every tab",
+  "article": "https://fullstack.school/refresh-token-rotation-race-condition/",
+  "measured": { "on": "", "items": [] },
+  "tryInXano": false
+}

@@ -1,0 +1,27 @@
+{
+  "name": "token-rotation",
+  "private": true,
+  "type": "module",
+  "description": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "@types/pg": "^8.23.1",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "embedded-postgres": "^18.7.0-beta.19",
+    "pg": "^8.23.1"
+  }
+}
