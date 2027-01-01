@@ -16,10 +16,10 @@
     "measure": "node src/measure.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
     "@types/pg": "^8.23.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "embedded-postgres": "~18.7.0-beta.19",
